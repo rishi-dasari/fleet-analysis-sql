@@ -1,0 +1,161 @@
+driver_id,driver_name,license_class,region,hire_date,safety_score,status
+1,Linda Johnson,CDL-B,Central,2021-06-14,76.3,Active
+2,Patricia White,CDL-A,East,2015-05-03,78.0,Active
+3,Charles Moore,Class C,West,2020-04-18,71.9,Active
+4,Sarah Miller,CDL-A,Central,2017-12-24,79.8,Active
+5,Elizabeth Thomas,CDL-B,West,2021-02-07,90.8,Active
+6,William Johnson,CDL-B,East,2016-09-13,62.3,On Leave
+7,Linda Moore,CDL-A,South,2019-11-11,68.3,Active
+8,David Davis,Class C,East,2022-08-15,86.5,Active
+9,Joseph Anderson,CDL-A,North,2018-09-19,83.7,Active
+10,Richard Jones,CDL-A,East,2013-08-13,92.4,Active
+11,Robert Harris,CDL-B,North,2022-01-12,90.3,Active
+12,Jessica Brown,Class C,South,2019-07-18,83.0,Active
+13,Jennifer Jackson,CDL-B,Central,2017-10-17,103.1,Active
+14,James Davis,Class C,East,2018-02-08,90.8,Active
+15,Susan Davis,CDL-B,South,2015-06-21,74.8,Active
+16,James Thomas,Class C,North,2015-10-17,69.3,Active
+17,Susan Wilson,Class C,East,2014-01-29,90.1,Active
+18,Linda Taylor,CDL-A,East,2016-10-18,85.7,Active
+19,Patricia White,Class C,West,2015-11-02,84.7,Active
+20,Charles Johnson,CDL-A,North,2014-01-18,87.9,Active
+21,Maria Taylor,Class C,Central,2018-06-15,97.0,Active
+22,Michael Moore,CDL-A,North,2013-03-18,81.0,Active
+23,William Brown,Class C,West,2018-06-08,80.9,Active
+24,Patricia Harris,CDL-B,East,2013-12-24,56.6,Active
+25,David Jackson,CDL-A,Central,2013-09-12,86.2,Active
+26,Richard Moore,CDL-A,Central,2014-11-15,91.1,Active
+27,Charles Anderson,CDL-B,East,2016-01-10,91.6,Terminated
+28,Maria Williams,CDL-B,West,2018-11-05,81.9,Active
+29,Patricia Smith,CDL-A,Central,2015-04-26,82.6,Active
+30,Susan Anderson,CDL-A,Central,2022-07-23,78.9,Active
+31,Charles Anderson,CDL-A,North,2016-06-26,89.4,Active
+32,William Davis,Class C,North,2014-09-02,90.7,Active
+33,Joseph Brown,CDL-A,East,2015-01-10,44.0,Active
+34,Sarah Miller,CDL-A,North,2017-11-07,95.3,Active
+35,Charles Williams,Class C,East,2015-06-07,79.5,Active
+36,Elizabeth Garcia,Class C,South,2014-01-08,85.6,Active
+37,Jennifer Brown,Class C,South,2020-04-07,82.7,Active
+38,Susan White,Class C,Central,2021-06-19,79.3,Active
+39,David Williams,CDL-A,West,2017-01-09,71.6,Active
+40,Robert Taylor,CDL-B,West,2017-09-11,88.5,Active
+41,Susan Jones,Class C,Central,2015-09-30,64.5,Active
+42,Maria Brown,CDL-B,East,2021-01-27,71.3,Active
+43,Jennifer Anderson,Class C,Central,2019-09-26,87.2,Active
+44,William Jones,CDL-B,Central,2016-12-08,74.5,Active
+45,Patricia Jones,CDL-A,Central,2014-11-03,90.9,On Leave
+46,Maria Smith,CDL-A,Central,2019-12-14,75.7,Active
+47,Jessica Smith,CDL-B,Central,2019-09-03,75.6,Active
+48,Joseph Moore,CDL-B,North,2021-02-23,74.1,Active
+49,Sarah White,CDL-A,Central,2021-04-23,74.7,Active
+50,Susan Thomas,CDL-A,East,2017-02-22,99.6,Active
+51,Richard Davis,CDL-B,East,2017-11-17,82.1,Active
+52,Joseph Jackson,CDL-A,South,2013-10-18,87.4,Active
+53,Richard Miller,Class C,West,2017-02-23,57.9,Active
+54,David Thomas,CDL-B,South,2020-07-04,87.1,Active
+55,Maria Johnson,CDL-A,Central,2013-01-09,91.9,Active
+56,James Brown,CDL-B,East,2014-10-06,67.0,Active
+57,Joseph Anderson,CDL-A,North,2016-07-11,71.5,Active
+58,Joseph White,Class C,East,2013-08-31,77.7,Terminated
+59,Linda Jones,Class C,West,2018-09-26,85.0,On Leave
+60,Robert Miller,CDL-B,West,2017-04-24,71.5,Active
+61,Maria Jones,Class C,West,2017-02-04,66.2,Active
+62,Richard Taylor,CDL-A,Central,2014-08-18,86.4,Active
+63,Richard Harris,Class C,East,2017-08-05,86.6,Active
+64,Jessica Moore,Class C,North,2016-03-24,71.5,Active
+65,Jennifer Johnson,CDL-B,South,2017-01-15,70.5,Active
+66,Robert Davis,CDL-A,North,2020-10-12,69.9,Active
+67,Richard Jackson,CDL-A,South,2018-04-27,65.5,Active
+68,Maria Jones,CDL-B,Central,2019-04-11,81.8,Terminated
+69,Sarah Thomas,CDL-A,South,2017-10-07,91.4,Active
+70,William Harris,CDL-A,South,2019-10-17,76.2,Active
+71,Jennifer Moore,Class C,South,2015-03-07,79.1,Active
+72,William Moore,CDL-A,Central,2018-08-30,71.9,On Leave
+73,Joseph Anderson,Class C,South,2019-08-31,110.9,Active
+74,Charles Wilson,Class C,South,2020-08-27,89.8,Active
+75,William Wilson,CDL-A,Central,2014-08-12,74.4,Active
+76,Jennifer Davis,CDL-A,West,2019-03-21,77.4,Active
+77,Linda Jones,CDL-A,Central,2021-02-24,58.6,Active
+78,Sarah Miller,Class C,East,2019-04-27,97.5,Active
+79,Maria Williams,CDL-B,South,2016-12-02,80.3,Active
+80,Patricia Jackson,Class C,South,2022-07-07,58.7,Terminated
+81,Joseph Harris,CDL-A,East,2013-02-01,91.8,Active
+82,Richard Moore,CDL-B,Central,2017-01-15,84.4,Active
+83,Robert White,CDL-A,North,2019-03-19,88.9,Active
+84,Patricia Smith,Class C,East,2016-07-21,93.3,Active
+85,Michael Garcia,CDL-B,West,2013-08-24,72.4,Active
+86,Linda Garcia,Class C,West,2019-04-17,86.7,On Leave
+87,James Wilson,CDL-A,West,2014-06-20,80.9,Active
+88,James Wilson,CDL-B,South,2022-03-23,92.7,Active
+89,Charles Moore,CDL-A,Central,2015-01-12,84.3,Active
+90,Elizabeth Anderson,CDL-B,South,2021-06-03,63.8,Active
+91,Charles Anderson,CDL-B,Central,2017-08-22,83.0,Active
+92,Jennifer Williams,CDL-B,Central,2015-01-11,60.4,Active
+93,Linda Johnson,Class C,Central,2020-08-26,75.9,Active
+94,Charles Brown,CDL-B,Central,2017-06-09,79.0,Active
+95,Charles Johnson,CDL-B,Central,2018-04-06,78.0,Active
+96,Elizabeth Smith,CDL-A,North,2014-07-23,83.1,Active
+97,David Johnson,CDL-B,North,2016-11-07,110.0,Active
+98,Sarah Johnson,CDL-A,South,2014-04-19,81.0,Active
+99,Jessica Anderson,Class C,West,2017-11-21,99.8,Active
+100,Robert Anderson,CDL-A,Central,2018-07-07,62.9,Active
+101,Jennifer Smith,Class C,East,2017-09-23,75.0,Active
+102,Jennifer Davis,CDL-B,South,2019-10-30,68.7,Active
+103,Linda Johnson,Class C,West,2016-01-10,84.5,Active
+104,Michael Williams,CDL-A,North,2017-11-30,57.2,Active
+105,Maria Davis,Class C,West,2017-12-31,82.8,Active
+106,Maria Jones,CDL-B,East,2020-04-17,90.4,Active
+107,Richard Taylor,CDL-A,South,2015-07-08,69.7,Active
+108,Patricia Jackson,CDL-B,North,2019-01-22,80.3,On Leave
+109,Joseph Taylor,CDL-B,West,2021-03-31,79.6,Active
+110,Jennifer Davis,CDL-A,South,2013-11-19,89.3,Active
+111,Maria Jackson,Class C,Central,2016-12-23,88.0,Active
+112,David White,Class C,North,2016-11-30,88.7,Active
+113,Michael Johnson,CDL-A,Central,2016-02-28,86.5,Active
+114,Michael Harris,CDL-A,East,2019-07-10,83.1,Terminated
+115,James Miller,Class C,North,2014-07-18,95.7,Active
+116,Michael Thomas,Class C,Central,2019-04-25,82.0,Active
+117,Joseph White,CDL-B,East,2019-06-18,81.0,Active
+118,Linda Harris,Class C,East,2020-08-22,96.4,Active
+119,Jessica Johnson,CDL-B,South,2014-08-10,87.7,On Leave
+120,Jessica Moore,CDL-A,East,2020-05-04,89.4,Active
+121,Jennifer Harris,CDL-B,East,2020-01-13,83.2,Active
+122,Sarah White,CDL-A,East,2021-01-08,68.2,Active
+123,Sarah Garcia,Class C,Central,2015-09-22,96.1,Active
+124,David Johnson,Class C,West,2021-05-18,78.1,Active
+125,Jennifer Williams,Class C,North,2020-06-20,70.4,Active
+126,Sarah Harris,CDL-A,Central,2016-09-25,81.6,Active
+127,James Wilson,CDL-B,East,2022-09-23,63.4,Active
+128,Patricia Brown,Class C,Central,2021-04-02,81.7,Active
+129,William Anderson,CDL-A,West,2022-01-13,73.4,Active
+130,Jennifer Moore,CDL-B,North,2015-08-04,90.8,Terminated
+131,Maria Williams,CDL-B,West,2016-09-21,65.1,Active
+132,David Harris,Class C,East,2016-07-29,84.6,Terminated
+133,Linda Johnson,CDL-A,Central,2017-08-03,78.4,Active
+134,William Johnson,CDL-A,East,2022-09-29,109.0,Terminated
+135,Robert Thomas,Class C,East,2021-02-05,67.7,Active
+136,Richard Thomas,Class C,South,2014-01-21,75.9,Terminated
+137,David Anderson,CDL-A,West,2020-04-26,87.8,Active
+138,Joseph Taylor,CDL-A,East,2014-02-18,72.7,Terminated
+139,Sarah Davis,CDL-A,West,2018-01-29,88.3,Active
+140,Elizabeth Davis,Class C,North,2019-12-01,96.7,Active
+141,Robert Thomas,CDL-A,North,2021-11-23,92.3,Active
+142,William Brown,CDL-A,South,2018-02-01,82.3,Active
+143,Jessica Brown,CDL-A,East,2016-09-14,95.5,Active
+144,Joseph Smith,CDL-A,West,2014-03-08,90.9,Active
+145,Jennifer Garcia,CDL-B,South,2021-05-13,80.9,Active
+146,Patricia Jackson,CDL-A,East,2017-06-28,91.4,Active
+147,Susan Wilson,Class C,West,2016-04-05,72.1,Active
+148,James Thomas,CDL-A,Central,2018-08-29,73.1,Active
+149,Richard White,CDL-A,Central,2021-05-24,76.9,Active
+150,Sarah Taylor,CDL-A,West,2019-05-05,97.5,Active
+151,Sarah Davis,CDL-A,East,2013-10-06,84.6,On Leave
+152,Michael Garcia,CDL-B,Central,2022-08-14,70.9,Terminated
+153,Charles Miller,CDL-B,East,2013-08-07,74.2,Active
+154,Jessica Harris,CDL-A,East,2020-03-16,61.2,Active
+155,Robert Jackson,Class C,North,2017-11-19,95.7,Active
+156,Jessica Johnson,Class C,East,2015-01-20,81.2,On Leave
+157,David Brown,Class C,East,2021-01-20,79.8,Terminated
+158,Joseph Taylor,Class C,West,2021-09-25,79.1,Active
+159,William Davis,CDL-B,Central,2016-08-30,68.3,Active
+160,Joseph White,Class C,Central,2015-03-06,74.4,Active
